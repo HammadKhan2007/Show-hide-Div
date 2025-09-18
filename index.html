@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Show/Hide Divs</title>
+</head>
+<body>
+  <h2>Show/Hide Divs Example</h2>
+
+  <button onclick="showDiv('home')">Home</button>
+  <button onclick="showDiv('about')">About</button>
+  <button onclick="showDiv('contact')">Contact</button>
+  <button onclick="showDiv('help')">Help</button>
+
+  <div id="home">
+    <h3>Welcome to Home</h3>
+    <p>This is the Home section.</p>
+  </div>
+
+  <div id="about" style="display:none">
+    <h3>About Us</h3>
+    <p>This is the About section.</p>
+  </div>
+
+  <div id="contact" style="display:none">
+    <h3>Contact Us</h3>
+    <p>This is the Contact section.</p>
+  </div>
+
+  <div id="help" style="display:none">
+    <h3>Help Section</h3>
+    <p>This is the Help section.</p>
+  </div>
+
+  <script>
+    function showDiv(divId) {
+      document.getElementById("home").style.display = "none";
+      document.getElementById("about").style.display = "none";
+      document.getElementById("contact").style.display = "none";
+      document.getElementById("help").style.display = "none";
+      document.getElementById(divId).style.display = "block";
+    }
+  </script>
+</body>
+</html>
